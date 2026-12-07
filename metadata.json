@@ -1,0 +1,6 @@
+{
+  "name": "Toronto PF&R — Ferry Operations & Park Services",
+  "description": "Modernized Toronto Parks, Forestry & Recreation portal featuring real-time island ferry schedules, interactive harbour route map, capacity-enforced passenger ticketing, mechanic dispatch, parks & programs discovery, and executive service analytics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

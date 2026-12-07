@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Toronto PF&amp;R Ferry and Parks Icon">
+  <rect width="512" height="512" rx="96" fill="#0369a1" />
+  <circle cx="256" cy="212" r="92" fill="#38bdf8" fill-opacity="0.24" />
+  <path d="M132 278 L256 172 L380 278 L344 334 L168 334 Z" fill="#ffffff" />
+  <rect x="218" y="132" width="76" height="46" rx="8" fill="#e0f2fe" />
+  <rect x="242" y="104" width="28" height="32" rx="4" fill="#bae6fd" />
+  <path d="M84 358 Q132 332 180 358 T276 358 T372 358 T428 358" fill="none" stroke="#bae6fd" stroke-width="22" stroke-linecap="round" />
+  <path d="M108 406 Q152 384 196 406 T284 406 T372 406 L404 406" fill="none" stroke="#7dd3fc" stroke-width="18" stroke-linecap="round" />
+</svg>
