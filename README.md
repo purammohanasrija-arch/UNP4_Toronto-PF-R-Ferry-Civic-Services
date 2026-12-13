@@ -43,6 +43,9 @@ A full-stack real-time civic operations and passenger management platform for **
 
 ## Documentation & Report
 
+- Project Explanation Video Script & Walkthrough: [PROJECT_EXPLANATION_VIDEO_GUIDE.md](./PROJECT_EXPLANATION_VIDEO_GUIDE.md)
+- Technologies Used Flowchart: [technologies-used-flowchart.png](./docs/images/technologies-used-flowchart.png)
+- Development & How It Works Flowchart: [development-and-how-it-works-flowchart.png](./docs/images/development-and-how-it-works-flowchart.png)
 - Detailed Project Report (PDF): [Toronto_PFR_Detailed_Project_Report.pdf](./Toronto_PFR_Detailed_Project_Report.pdf)
 - Deployment & API Reference: [DEPLOYMENT_AND_HANDOVER.md](./DEPLOYMENT_AND_HANDOVER.md)
 - Research & EDA Summary: [RESEARCH_AND_EDA_SUMMARY.md](./RESEARCH_AND_EDA_SUMMARY.md)
